@@ -1,4 +1,4 @@
 # Team Members
 
-**_Management_**
-  *Github: 
+**_Management_** / Pau Pedra
+  * **GitHub:** 
