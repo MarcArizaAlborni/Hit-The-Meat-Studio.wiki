@@ -13,19 +13,21 @@ It is based in 1 vs 1 duels between a selection of characters organized in a bes
 
 ![](http://wiki.shoryuken.com/images/b/bf/Sf2fight.png)
 
+# Team Photo
+
 # Members
 
-### **_Management:_** _Pau Pedra_
-- **GitHub:**  [OuEsquerra](https://github.com/OuEsquerra)
+**Management:** Pau Pedra
+- GitHub:  [OuEsquerra](https://github.com/OuEsquerra)
 
-### **_Management:_** _Ángel González_
-- *GitHub:*  [BarcinoLechiguino](https://github.com/BarcinoLechiguino)[M1R4B3L](https://github.com/M1R4B3L)
+**Management:** Ángel González
+- GitHub:  [BarcinoLechiguino](https://github.com/BarcinoLechiguino)[M1R4B3L](https://github.com/M1R4B3L)
 
-### **_Management:_** _Adrián Mirabel_
-- *GitHub:*  [M1R4B3L](https://github.com/M1R4B3L)
+**Management:** Adrián Mirabel
+- GitHub:  [M1R4B3L](https://github.com/M1R4B3L)
 
-### **_Management:_** _Marc Ariza_
-- **GitHub:**  [MarcArizaAlborni](https://github.com/MarcArizaAlborni)
+**Management:** Marc Ariza
+- GitHub:  [MarcArizaAlborni](https://github.com/MarcArizaAlborni)
 
 # Index Page
 
