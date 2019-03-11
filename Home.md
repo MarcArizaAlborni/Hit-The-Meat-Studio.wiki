@@ -36,4 +36,4 @@ It is based in 1 vs 1 duels between a selection of characters organized in a bes
 * [UI](https://github.com/OuEsquerra/Tus-muertos/wiki/UI)
 * [Audio](https://github.com/OuEsquerra/Tus-muertos/wiki/Audio)
 * [Art](https://github.com/OuEsquerra/Tus-muertos/wiki/Art)
-* [Reference Links] (https://github.com/OuEsquerra/Tus-muertos/wiki/Reference-Links)
+* [Reference Links](https://github.com/OuEsquerra/Tus-muertos/wiki/Reference-Links)
