@@ -21,7 +21,7 @@ It is based in 1 vs 1 duels between a selection of characters organized in a bes
 - GitHub:  [OuEsquerra](https://github.com/OuEsquerra)
 
 **Management:** Ángel González
-- GitHub:  [BarcinoLechiguino](https://github.com/BarcinoLechiguino)[M1R4B3L](https://github.com/M1R4B3L)
+- GitHub:  [BarcinoLechiguino](https://github.com/BarcinoLechiguino)
 
 **Management:** Adrián Mirabel
 - GitHub:  [M1R4B3L](https://github.com/M1R4B3L)
