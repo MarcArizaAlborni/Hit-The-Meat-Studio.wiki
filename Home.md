@@ -39,4 +39,4 @@ It is based in 1 vs 1 duels between a selection of characters organized in a bes
 * [Reference Links](https://github.com/OuEsquerra/Tus-muertos/wiki/Reference-Links)
 
 
-file:///F:/PERFIL%20DE%20USUARIO/Desktop/Sprites/Balrog/Victory%20Poses/Balrog-SF2-Victory-Pose-1.gif
+[image]file:///F:/PERFIL%20DE%20USUARIO/Desktop/Sprites/Balrog/Victory%20Poses/Balrog-SF2-Victory-Pose-1.gif
