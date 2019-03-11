@@ -24,3 +24,18 @@ It is based in 1 vs 1 duels between a selection of characters organized in a bes
 
 #### **_Management:_** _Marc Ariza_
 - **GitHub:** 
+
+
+
+
+
+
+
+
+# References/Information Websites
+
+https://en.wikipedia.org/wiki/CP_System CPS
+https://streetfighter.fandom.com/es/wiki/Street_Fighter_II informacio general
+https://vgsales.fandom.com/wiki/Street_Fighter Sells
+https://vgmrips.net/packs/pack/street-fighter-ii-the-world-warrior-cp-system all the audios 
+https://github.com/libertyernie/LoopingAudioConverter/releases/tag/v1.3 audio converter
