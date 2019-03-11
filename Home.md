@@ -37,5 +37,3 @@ It is based in 1 vs 1 duels between a selection of characters organized in a bes
 * [Audio](https://github.com/OuEsquerra/Tus-muertos/wiki/Audio)
 * [Art](https://github.com/OuEsquerra/Tus-muertos/wiki/Art)
 * [Reference Links](https://github.com/OuEsquerra/Tus-muertos/wiki/Reference-Links)
-
-![](https://github.com/OuEsquerra/Tus-muertos/blob/3c89a026715350e0624c0aa2b7fb7f5ee1c51a01/Balrog-Defeat-Icon.png)
