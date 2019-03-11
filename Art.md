@@ -10,5 +10,4 @@ There are also some exceptions to the realistic mood that reinforce the idea of 
  
 
 Or Dhalsim a Yoga profesional from India that can stretch its body parts in an impossible way for a real human body and is able to throw fire through its mouth.
-![Dhalsim] 
-(https://cdn.wikimg.net/en/strategywiki/images/0/01/SSF2T_Dhalsim.gif)
+![Dhalsim](https://cdn.wikimg.net/en/strategywiki/images/0/01/SSF2T_Dhalsim.gif)
