@@ -21,8 +21,8 @@
 18. [USA (Ken) I](https://github.com/OuEsquerra/Tus-muertos/blob/master/Wiki%20files/Audio/Soundtrack/18%20U.S.A.%20(Ken)%20I.ogg)
 19. [USA (Ken) II](https://github.com/OuEsquerra/Tus-muertos/blob/master/Wiki%20files/Audio/Soundtrack/19%20U.S.A.%20(Ken)%20II.ogg)
 20. [USSR (Zangief) I](https://github.com/OuEsquerra/Tus-muertos/blob/master/Wiki%20files/Audio/Soundtrack/20%20U.S.S.R.%20(Zangief)%20I.ogg)
-21. [USSR (Zangief) II]()
-22. []()https://github.com/OuEsquerra/Tus-muertos/blob/master/Wiki%20files/Audio/Soundtrack/21%20U.S.S.R.%20(Zangief)%20II.ogg
+21. [USSR (Zangief) II](https://github.com/OuEsquerra/Tus-muertos/blob/master/Wiki%20files/Audio/Soundtrack/21%20U.S.S.R.%20(Zangief)%20II.ogg)
+22. []()
 23. [India (Dhalsim) I](https://github.com/OuEsquerra/Tus-muertos/blob/master/Wiki%20files/Audio/Soundtrack/22%20India%20(Dhalsim)%20I.ogg)
 24. [India (Dhalsim) II](https://github.com/OuEsquerra/Tus-muertos/blob/master/Wiki%20files/Audio/Soundtrack/23%20India%20(Dhalsim)%20II.ogg)
 25. [Ending (Ryu)](https://github.com/OuEsquerra/Tus-muertos/blob/master/Wiki%20files/Audio/Soundtrack/32%20Ending%20(Ryu).ogg)
