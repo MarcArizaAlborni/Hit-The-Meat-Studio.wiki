@@ -30,9 +30,9 @@ The game consists in 1 vs 1 duels between a selection of characters, each with t
 
 # Index Page
 
-* [General Analysis](https://github.com/OuEsquerra/Tus-muertos/wiki/General-analysis)
-* [Design](https://github.com/OuEsquerra/Tus-muertos/wiki/Design)
-* [UI](https://github.com/OuEsquerra/Tus-muertos/wiki/UI)
-* [Audio](https://github.com/OuEsquerra/Tus-muertos/wiki/Audio)
-* [Art](https://github.com/OuEsquerra/Tus-muertos/wiki/Art)
-* [Reference Links](https://github.com/OuEsquerra/Tus-muertos/wiki/Reference-Links)
+* [General Analysis](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/General-analysis)
+* [Design](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/Design)
+* [UI](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/UI)
+* [Audio](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/Audio)
+* [Art](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/Art)
+* [Reference Links](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/Reference-Links)
