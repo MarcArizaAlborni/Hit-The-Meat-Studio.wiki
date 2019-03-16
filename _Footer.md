@@ -25,4 +25,3 @@ Being different from other fighting games of that time, SF2 has no PowerUps, or 
 Damage stats are random based on a pool  of numbers (different for each character and attack). So that the player never knew how many hits he would need to beat its opponent.
 
 We will see collision layouts and hitboxes of each level and character later in the wiki.
-
