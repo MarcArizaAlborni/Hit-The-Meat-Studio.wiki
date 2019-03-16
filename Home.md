@@ -8,7 +8,7 @@
 
 **_Street fighter II: The World Warrior_** is a 2D fighting videogame developed by Capcom which was released in 1992 for Arcades and the SNES console. It is a sequel to Street Fighter, which was released in 1987.
 
-The game consists in 1 vs 1 duels between a selection of characters, each with their own unique moveset and playstyle, in which the first player that knocks out the other by reducing their opponent's health bar to zero in 2 out of 3 rounds wins the duel.
+The game consists in 1 vs 1 duels between a selection of characters, each with their own unique moveset and playstyle, in which the first player that knocks out the other by reducing their opponent's health bar to zero in a best of three rounds wins the duel.
 
 ![](http://wiki.shoryuken.com/images/b/bf/Sf2fight.png)
 
