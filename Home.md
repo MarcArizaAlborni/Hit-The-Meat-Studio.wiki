@@ -30,9 +30,9 @@ The game consists in 1 vs 1 duels between a selection of characters, each with t
 
 # Index Page
 
-* [General Analysis](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/General-analysis)
-* [Design](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/Design)
-* [UI](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/UI)
-* [Audio](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/Audio)
-* [Art](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/Art)
+* [General Analysis](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/1.-General-analysis)
+* [Design](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/2.-Design)
+* [UI](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/3.-UI)
+* [Audio](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/4.-Audio)
+* [Art](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/5.-Art)
 * [Reference Links](https://github.com/OuEsquerra/Beat-The-Meat-Studio/wiki/Reference-Links)
