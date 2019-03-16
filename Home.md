@@ -13,7 +13,7 @@ The game consists in 1 vs 1 duels between a selection of characters, each with t
 ![](http://wiki.shoryuken.com/images/b/bf/Sf2fight.png)
 
 # Team Photo
-(https://github.com/OuEsquerra/Beat-The-Meat-Studio/blob/master/Wiki%20files/Reference%20images/Team%20Photo.jpg)
+![](https://github.com/OuEsquerra/Beat-The-Meat-Studio/blob/master/Wiki%20files/Reference%20images/Team%20Photo.jpg)
 
 # Members
 
