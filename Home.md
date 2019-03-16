@@ -1,7 +1,4 @@
 # Game title
-
-![](https://github.com/OuEsquerra/Beat-The-Meat-Studio/blob/master/Wiki%20files/Reference%20images/street%20fighter%202%20title.png?raw=true)
-
 ![](https://github.com/OuEsquerra/Beat-The-Meat-Studio/blob/master/Wiki%20files/UI%20%20Elements%20%2B%20Sprites%20and%20Animations%20(II)/UI/SF2-TWW-Logo.gif)
 
 ### Street fighter 2: The World Warrior
