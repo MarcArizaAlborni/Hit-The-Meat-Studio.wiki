@@ -10,7 +10,8 @@
 The game consists in 1 vs 1 duels between a selection of characters, each with their own unique moveset and playstyle, in which the first player that knocks out the other by reducing their opponent's health bar to zero in a best of three rounds wins the duel.
 
 ![](http://wiki.shoryuken.com/images/b/bf/Sf2fight.png)
-
+# Team Logo
+![](https://github.com/OuEsquerra/Beat-The-Meat-Studio/blob/master/Wiki%20files/MEAT%20SI.png?raw=true)
 # Team Photo
 ![](https://github.com/OuEsquerra/Beat-The-Meat-Studio/blob/master/Wiki%20files/Reference%20images/Team%20Photo.jpg)
 
